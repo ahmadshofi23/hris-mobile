@@ -1,12 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:flutter_svg/svg.dart' as ic_home;
 import 'package:hris_mobile/feature/attendance/presentation/ui/screens/attendance_screen.dart';
 import 'package:hris_mobile/feature/expanse/presentation/ui/screens/expanse_screen.dart';
 import 'package:hris_mobile/feature/home/presentation/ui/screens/home_screen.dart';
 import 'package:hris_mobile/feature/leave/presentation/ui/screens/leave_screen.dart';
 import 'package:hris_mobile/feature/task/presentation/ui/screens/task_screen.dart';
-import 'package:hris_mobile/shared/theme/app_color.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
